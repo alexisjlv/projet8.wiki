@@ -28,3 +28,4 @@ Si nous souhaiterions scaler notre applications pour y incorporer plus de foncti
 * Pubs : Penser à une autre façon de générer de l’argent, google ads faisant appel a plusieurs contenus externe, il ralentit le chargement, on notera également que sur smartphone des publicités google ads intrusives redirigent l’utilisateur sur d’autres pages.
 * Minifier / compresser les fichiers css et javascript de notre application pour réduire le temps de chargement.
 * Déférer / asynchroniser le chargement de certains fichiers css qui bloquent le chargement de la page.
+* Utiliser plus de jsdoc pour rendre le projet plus compréhensible.
