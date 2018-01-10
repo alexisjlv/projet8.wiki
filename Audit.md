@@ -6,6 +6,7 @@ Audit de performance de todolist.me en vue du potentiel scaling de notre applica
 Tout d’abord, le site charge de nombreuses images à différents formats, ce qui ralentit grandement le temps de chargement du site, on notera le fichier “texture.png”, qui avec ses 637ms de temps de chargement représente près de 1/6 du total du chargement.
 Il y a ensuite la pub qui impacte le temps de chargement, appelant des ressources extérieures.
 Le site fait également appel à des API externes, notamment celle de Facebook, twitter et google plus, ce qui génère des chargements supplémentaires.
+On notera aussi que le design du site n’est pas responsive, et que il y aurait la possibilité de regrouper tous les icones sur un tileset pour optimiser le chargement.
 Pour finire sur les points négatifs, certains évènements d’erreurs déclenchent des “alert()” au lieu de mettre des modales, qui seraient moins intrusives, qui bloquent l’utilisateur le temps de la valider.
 
 Le site est également bien optimisé sur certains points, notamment sur le temps de réponse du serveur, le chargement asynchrone des scripts ce qui garantit de ne pas bloquer la page lors du chargement, une taille du DOM dans la normale, et des fichiers css et javascript qui ont bien étés minifiés pour leur garantir une taille optimale.
