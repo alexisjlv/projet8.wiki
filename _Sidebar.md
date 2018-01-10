@@ -4,6 +4,7 @@
 
 **Fonctionnement**
 
+[Explication du fonctionnement du projet](https://github.com/alexisjlv/projet8/wiki/Utilisation-:)
 
 **Documentation Technique**
 
