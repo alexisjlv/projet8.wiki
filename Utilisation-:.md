@@ -67,3 +67,11 @@ Cliquer sur "Clear completed" situé en bas a droite de l'encart des taches pour
 
 ![](http://projet8.alexis-jolivel.com/img-github/14.png)
 ![](http://projet8.alexis-jolivel.com/img-github/15.png)
+
+
+
+## Modifier une tache
+
+Double cliquer sur la tache, faire la modification et appuyez sur "Entrée" ou cliquez à coté pour enregistrer.
+
+![](http://projet8.alexis-jolivel.com/img-github/16.png)
