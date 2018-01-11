@@ -10,7 +10,7 @@ Met en place les paramètres par défaut pour toutes les méthodes des templates
 
 
 
-**`function (data) {}`**
+**`Template.prototype.show = function (data) {}`**
 * Paramètre : `{object} data` | L'objet qui contient les clés que l'on veut trouver dans le template à remplacer.
 * Renvoie: `{string} HTML` | string de l'élément <li>.
 
@@ -32,7 +32,7 @@ view.show({<br>
 
 
 
-**`function (activeTodos) {}`**
+**`Template.prototype.itemCounter = function (activeTodos) {}`**
 * Paramètre : `{number} activeTodos` | Le nombre de taches actives.
 * Renvoie: `{string} string` | Contient le compteur.
 
@@ -44,7 +44,7 @@ Affiche un compteur de combien de taches restent à compléter.
 
 
 
-**`function (completedTodos) {}`**
+**`Template.prototype.clearCompletedButton = function (completedTodos) {}`**
 * Paramètre : `{[type]} completedTodos` | Le nombre de taches complétées.
 * Renvoie: `{string} string` | Contient le compteur.
 
