@@ -1,4 +1,4 @@
-## Liste des fonctions présentes dans controller.js
+## Liste des fonctions présentes dans template.js
 
 **`function Template() {}`**
 
